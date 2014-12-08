@@ -1,3 +1,17 @@
 Welcome to the Enspiral Services Wiki!
 
-it's possible to edit this locally then push as a git repo!
+This is an open wiki designed to make it easier for people inside and outside the organisation to find relevant answers to common questions. If you have something you would like to see included please 
+
+## Contents
+
+*(will be hyperlinked once the page names are stable)*
+
+1. What is Enspiral Services
+2. Contacting Enspiral Services
+3. People and Roles
+4. Onboarding
+5. Collaborative funding
+
+
+Note you can can pull github wiki's down and edit them locally!
+

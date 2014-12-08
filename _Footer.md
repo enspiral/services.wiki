@@ -1,5 +1,2 @@
-Welcome to the 
 
-## Contents
-
-*(will be hyperlinked once page names settle)*
+*(hyperlinked footer once page names settle?)*
