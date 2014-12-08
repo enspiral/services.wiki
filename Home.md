@@ -1,4 +1,4 @@
-## Introduction
+## Introduction ![](http://static.squarespace.com/static/5169f4a1e4b0fdc6c23ef665/t/516a30bae4b0af9d19e3be3d/1416862466962/?format=750w)
 
 Welcome to the Enspiral Services Wiki!
 
