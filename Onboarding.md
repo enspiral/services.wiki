@@ -1,5 +1,5 @@
 This page is to help prepare members to join, and to help existing members onboard new members.
-If you ever have questions about this process please email Tracey : tracey@enspiral.com
+If you ever have questions about this process please email Tracey : services@enspiral.com
 
 # Prospective members
 
@@ -21,6 +21,7 @@ The following forms are designed to make easier for Enspiral Serives admin to se
 [Onboarding form 2](https://docs.google.com/a/enspiral.com/forms/d/1t94CQANf7aeNDBdmukUHktkvGmTawBxVXXkln4f5sfA/viewform) - confirm contract signed, accounts set up correctly
 
 
+[Welcome Document](https://docs.google.com/a/enspiral.com/document/d/1xsoEXqWeAVEDXLYnmg8yv2D1welolbP3UMZ4otU2uS0/edit#heading=h.baz8ly1ft2a0) - to share with new member
 
 ## *Working as a freelancer (is this even a section?)*
 

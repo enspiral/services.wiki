@@ -13,6 +13,9 @@ This is an open wiki designed to make it easier for people inside and outside th
 5. [Collaborative funding]()
 6. Useful links
 
+---
 
-Note you can can pull github wiki's down and edit them locally!
+
+
+ 
 
