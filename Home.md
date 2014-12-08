@@ -10,13 +10,13 @@ If you're brand new here, the following might be useful:
 
 *(will be hyperlinked once the page names are stable)*
 
-## Internal processes
+## Our processes
 
-1. Useful links
-2. [Onboarding]()
+1. [Onboarding]()
 2. [Collaborative funding]() 
 3. Client contracts
 4. Invoicing clients
+5. Useful links
 
 ---
 
