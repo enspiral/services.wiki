@@ -1,1 +1,27 @@
-placeholder
+This page is to help prepare members to join, and to help existing members onboard new members.
+If you ever have questions about this process please email Tracey : tracey@enspiral.com
+
+# Prospective members
+
+If you're a prospective member looking to do onboarding, then you've either been invited to join an existing team, or plan to work as a freelancer.
+In either case, you will need :
+
+- an existing member to sponsor your membership
+- to know whether you are joining as an [contractor or employee](https://docs.google.com/a/enspiral.com/document/d/1adoc0HzxJJtsn-pB6fnio4NEnJeM2_Sy7gpIJ4LKMsU/edit#heading=h.6pxt451sztv9)
+
+
+# Sponsoring members
+
+## Onboarding to an existing team
+
+The following forms are designed to make easier for Enspiral Serives admin to set up the appropriate account for new members, and to make sure onboarding is as smooth as possible for the new member.
+
+[Onboarding form 1](https://docs.google.com/a/enspiral.com/forms/d/1w_l52oDcGDdbtUOId7RBgY4eQbOv0AUSwg--zxvdxPE/viewform) - ask for specifc accounts, specify contract type required
+
+[Onboarding form 2](https://docs.google.com/a/enspiral.com/forms/d/1t94CQANf7aeNDBdmukUHktkvGmTawBxVXXkln4f5sfA/viewform) - confirm contract signed, accounts set up correctly
+
+
+
+## *Working as a freelancer (is this even a section?)*
+
+
