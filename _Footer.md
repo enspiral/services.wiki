@@ -1,2 +1,1 @@
-
-*(hyperlinked footer once page names settle?)*
+[Home / Index](/home)
