@@ -1,5 +1,4 @@
-# Enspiral Services <div> ![](wiki/images/enspiral.png) </div>
-
+# Enspiral Services 
 
 ## Introduction 
 
@@ -21,7 +20,7 @@ If you're brand new here, the following might be useful:
 
 ---
 
-
+![](wiki/images/enspiral.png)
 
  
 
