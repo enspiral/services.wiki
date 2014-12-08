@@ -1,6 +1,6 @@
-## Introduction ![](/images/enspiral.png)
+## Introduction
 
-Welcome to the Enspiral Services Wiki!
+Welcome to the Enspiral Services Wiki! ![](/images/enspiral.png)
 
 If you're brand new here, the following might be useful:
 
