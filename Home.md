@@ -1,6 +1,5 @@
 Welcome to the Enspiral Services Wiki!
 
-This is an open wiki designed to make it easier for people inside and outside the organisation to find relevant answers to common questions. If you have something you would like to see included please check out the [How to contribute page]()
 
 ## Contents
 
@@ -12,6 +11,9 @@ This is an open wiki designed to make it easier for people inside and outside th
 4. [Onboarding]()
 5. [Collaborative funding]()
 6. Useful links
+7. Product leads:
+  1. Client contracts
+  2. Invoicing clients
 
 ---
 

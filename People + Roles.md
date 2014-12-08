@@ -1,7 +1,7 @@
 ## Administration
 
-Tracey
-Dale
+- Tracey
+- Dale
 
 ---
 
