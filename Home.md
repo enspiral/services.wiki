@@ -20,7 +20,7 @@ If you're brand new here, the following might be useful:
 
 ---
 
-![](wiki/images/enspiral.png)
+[![](wiki/images/enspiral.png)](http://www.enspiral.com)
 
  
 
