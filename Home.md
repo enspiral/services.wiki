@@ -1,6 +1,5 @@
-## Introduction
+## Enspiral Services - Introduction ![](wiki/images/enspiral.png)
 
-Welcome to the Enspiral Services Wiki! 
 ![](wiki/images/enspiral.png)
 
 If you're brand new here, the following might be useful:
