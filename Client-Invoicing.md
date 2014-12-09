@@ -6,4 +6,4 @@ Team members are responsible for clearly communicating hours worked to project l
  
 [How to invoice](https://docs.google.com/document/d/1nXsC-9c52d0XzlBjDMIYJtnpHcEBCCR9JkssD2l1s_I/edit?usp=sharing)
 
-[Using Team & Allocation tracking codes](http://www.youtube.com/watch?v=eXrjWE7C7Jk) (video)
+[Team & Allocation tracking codes](http://www.youtube.com/watch?v=eXrjWE7C7Jk) (video)
