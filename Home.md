@@ -9,9 +9,10 @@ If you're brand new here, the following might be useful:
 ## Our processes
 
 1. [Onboarding](Onboarding)
-2. [Marketplace](Marketplace)
-3. [Client contracts](Client-contracts)
-4. [Client invoicing](Client-invoicing)
+2. Client work
+  1. [Marketplace](Marketplace)
+  3. [Client contracts](Client-contracts)
+  4. [Client invoicing](Client-invoicing)
 2. [Collaborative funding](Collaborative-funding)
 4. [Expenses](Expenses)
 5. [Useful links](Useful-links)
