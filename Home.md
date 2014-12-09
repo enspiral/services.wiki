@@ -18,9 +18,8 @@ If you're brand new here, the following might be useful:
 4. [Client invoicing](Client-invoicing)
 5. [Useful links](Useful-links)
 
----
 
-[![](wiki/images/enspiral.png)](http://www.enspiral.com)
+
 
  
 
