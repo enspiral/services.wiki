@@ -1,18 +1,20 @@
-# Social
+## Enspiral Services
 
-[Enspiral’s G+ group](https://plus.google.com/u/0/communities/116868233957153111149?cfem=1) 
-to connect with the larger network (150 people) about random things
+- [**Loomio**](https://www.loomio.org/g/FlxXCYzb/enspiral-services) - where Services members make decisions
+- [**homepage**](http://craftworks.enspiral.com)
+- [**blog**]()
 
-[Enspiral loomio group](https://www.loomio.org/g/1xCPyY46/enspiral
-) has everyone on enspiral. Lots of general enspiral related discussions.
+## Enspiral
 
-[Enspiral Services loomio group](https://www.loomio.org/g/FlxXCYzb/enspiral-services
-) for only service members to make decisions
+- [**Loomio**](https://www.loomio.org/g/1xCPyY46/enspiral)  general Enspiral-related discussions
+- [**Google+**](https://plus.google.com/u/0/communities/116868233957153111149?cfem=1)  connect with the broader network about random things
 
-# Money
+## Other SaaS tools
 
-[Xero](https://login.xero.com/) for invoicing, login with your enspiral account 
+- [**my.enspiral**](http://my.enspiral.com)  *(a.k.a the Enspiral Backend)* manage your Enspiral funds
+- [**MinuteDock**](https://minutedock.com)  time tracking for projects
+- [**HipChat**](https://www.hipchat.com/) team chat
+- [**Trello**](https://www.trello.com/) basic task tracking for teams
+- [**Xero**](https://login.xero.com/)  invoicing (login with your enspiral account)
 
-[my.enspiral](http://my.enspiral.com) for managing your enspiral funds 
 
-currently Dale does invoicing for Services, email dale@enspiral.com 
