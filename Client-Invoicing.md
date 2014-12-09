@@ -4,7 +4,7 @@ All clients are billed through [Xero](https://login.xero.com). Allocations feed 
 
 **Project Lead** - all client communication, including invoicing for hours worked by team members.
 
-**Team members** - clearly communicating hours worked to project lead.
+**Team members** - clearly communicating hours worked to project lead. Tools such at [Minutedock](https://minutedock.com) can be used to facilitate this
 
 
 ## Guides
