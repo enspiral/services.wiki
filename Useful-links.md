@@ -1,6 +1,7 @@
 ## Enspiral Services
 
 - [**Loomio**](https://www.loomio.org/g/FlxXCYzb/enspiral-services)  where members make decisions
+- [The Marketplace](https://www.loomio.org/g/qHRl19uF/enspiral-services-marketplace) where job leads are discussed
 - [**Cobudget**](https://http://cobudget.co) where do collaborative funding
 - [**homepage**](http://craftworks.enspiral.com)
 - [**blog**]()
