@@ -5,7 +5,7 @@
 If you're brand new here, the following might be useful:
 
 1. [What is Enspiral Services]()
-2. [Contacting us]()
+2. [Contact us]()
 3. [People and Roles]()
 
 *(will be hyperlinked once the page names are stable)*
