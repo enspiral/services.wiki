@@ -1,6 +1,4 @@
-See [Tracey's rad guide](http://tracey.enspiraldev.com/members/expenses/)
-
-it covers:
+See [Tracey's rad guide](http://tracey.enspiraldev.com/members/expenses/) which covers:
 
 - Claiming expenses
 - Assets
