@@ -15,7 +15,7 @@ If you're brand new here, the following might be useful:
 1. [Onboarding]()
 2. [Collaborative funding]() 
 3. Client contracts
-4. Invoicing clients
+4. Client invoicing
 5. Useful links
 
 ---
