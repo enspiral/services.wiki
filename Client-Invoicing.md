@@ -1,4 +1,4 @@
-All clients are billed through [Xero](https://login.xero.com). Allocations feed into [collaborative funding]() process.
+All clients are billed through [Xero](https://login.xero.com). Allocations feed into [collaborative funding](Collaborative-funding) process.
 
 ## Responsibilities 
 
