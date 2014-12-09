@@ -12,7 +12,7 @@
 
 ## Other SaaS tools
 
-- [**my.enspiral**](http://my.enspiral.com)  *(a.k.a the Enspiral Backend)* manage your Enspiral funds
+- [**my.enspiral**](http://my.enspiral.com)  (a.k.a the **Enspiral Backend**) manage your Enspiral funds
 - [**MinuteDock**](https://minutedock.com)  time tracking for projects
 - [**HipChat**](https://www.hipchat.com/) team chat
 - [**Trello**](https://www.trello.com/) basic task tracking for teams
