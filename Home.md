@@ -1,7 +1,5 @@
 # Enspiral Services 
 
-## Introduction 
-
 If you're brand new here, the following might be useful:
 
 1. [What is Enspiral Services]()
