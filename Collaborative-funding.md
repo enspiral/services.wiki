@@ -6,5 +6,5 @@ At the end of each month, we run collaborative funding through [Cobudget](http:/
 
 0. member allocations are collected
 1. 'buckets' (potential projects) are proposed
-2. members allocate funds to the buckets they would like to see supported
+2. members decide which buckets their allocations will support
 3. funded projects are executed 
