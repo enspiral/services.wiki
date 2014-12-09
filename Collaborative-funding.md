@@ -1,1 +1,2 @@
-placeholder
+During invoicing, members decide an allocation percentage - this is set aside and goes into collaborative funding.
+At the end of each month, we run collaborative funding through [Cobudget](http://cobudget.co/) 
