@@ -10,11 +10,12 @@ If you're brand new here, the following might be useful:
 
 ## Our processes
 
-1. [Onboarding]()
-2. [Collaborative funding]() 
-3. [Client contracts]()
+1. [Onboarding](Onboarding)
+2. [Collaborative funding](Collaborative-funding) 
+3. [Client contracts](Client-contracts)
 4. [Client invoicing](Client-invoicing)
 5. [Useful links](Useful-links)
+6. [Wiki howto](wiki-howto)
 
 
 
