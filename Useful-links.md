@@ -1,6 +1,6 @@
 ## Enspiral Services
 
-- [**Loomio**](https://www.loomio.org/g/FlxXCYzb/enspiral-services) - where Services members make decisions
+- [**Loomio**](https://www.loomio.org/g/FlxXCYzb/enspiral-services) - where members make decisions
 - [**homepage**](http://craftworks.enspiral.com)
 - [**blog**]()
 
