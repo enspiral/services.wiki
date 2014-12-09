@@ -2,9 +2,9 @@ All clients are billed through Xero. Allocations feed into collaborative funding
 
 ## Responsibilities 
 
-- **Project Lead** - all client communication, including invoicing for hours worked by team members.
-- **Team members** - clearly communicating hours worked to project lead.
+**Project Lead** - all client communication, including invoicing for hours worked by team members.
 
+**Team members** - clearly communicating hours worked to project lead.
 
 
 ## Guides
