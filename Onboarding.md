@@ -22,7 +22,7 @@ The following forms are designed to make easier for admins to set up the appropr
 [Onboarding form 1](https://docs.google.com/a/enspiral.com/forms/d/1w_l52oDcGDdbtUOId7RBgY4eQbOv0AUSwg--zxvdxPE/viewform) - this form is for: 
 
 - requesting a contract (Employee, Sole Trader, Multiple Director)
-- requesting access to SaaS tools (NB: SA = Services admin, FA = Foundation admin ) : 
+- requesting access to SaaS tools (SA = Services admin, FA = Foundation admin) : 
   - Google Apps access (FA)
   - Enspiral email address (FA)
   - HipChat
