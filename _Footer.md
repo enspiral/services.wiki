@@ -1,5 +1,5 @@
 [Home / Index](home) 
 
-[![](wiki/images/enspiral.png)](http://www.enspiral.com)
+[![](https://github.com/enspiral/services/wiki/images/enspiral.png)](http://www.enspiral.com)
 
 
