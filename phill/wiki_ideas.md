@@ -6,6 +6,9 @@
 
 https://help.github.com/categories/wiki/
 
+http://blackbe.lt/github-wiki-sidebar-table-contents-header-footer/
+
+
 
 ## Examples of great wikis:
 
@@ -18,6 +21,20 @@ https://github.com/mcMMO-Dev/mcMMO/wiki
 https://github.com/Netflix/Hystrix/wiki
 
 https://github.com/guard/guard/wiki
+
+
+## Wiki Structure?
+
+Identify sections, create folder, page names starting with section number?
+Sidebars - auto generated, or manual?  See great example of manual here: 
+
+https://github.com/guard/guard/wiki
+
+Folder sidebars - use custom Sidebars for each folder / section? Too much effort to maintain?  Manual main index, auto-generate sub-folder sidebars - could be a good compromise.
+
+**Sidebar Notes**
+
+"Once you have a local copy of the wiki, simply create a file called _Sidebar.ext containing the sidebar content. The sidebar will appear on all pages in the current directory and on all pages in sub directories that don't have their own _Sidebar.ext file. So if you want to create a sidebar that's only displayed on a couple of pages, create a sub directory and move the pages and sidebar into it. Directories have no effect on the URL structure of the wiki."
 
 
 ##Ideas
