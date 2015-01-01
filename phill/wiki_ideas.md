@@ -8,6 +8,9 @@ https://help.github.com/categories/wiki/
 
 http://blackbe.lt/github-wiki-sidebar-table-contents-header-footer/
 
+** Setting Image sizes with markdown ** 
+
+https://github.com/mojombo/gollum-demo/blob/master/Mordor/Eye-Of-Sauron.md
 
 
 ## Examples of great wikis:
