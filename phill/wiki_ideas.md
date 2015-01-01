@@ -10,9 +10,13 @@ https://help.github.com/categories/wiki/
 ## Examples of great wikis:
 
 https://github.com/snowplow/snowplow/wiki - tables, sidebar
+
 https://github.com/thinkaurelius/titan/wiki
+
 https://github.com/mcMMO-Dev/mcMMO/wiki
+
 https://github.com/Netflix/Hystrix/wiki
+
 https://github.com/guard/guard/wiki
 
 
