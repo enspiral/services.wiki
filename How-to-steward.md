@@ -41,3 +41,5 @@ The purpose of a stewarding meeting is to make time for the steward to support t
 - laughter (no pressure)
 
 ## Confidentiality + Safety
+
+....... to be completed
