@@ -10,7 +10,7 @@ I look forward to it being rounded out in the future but others' insights and an
 
 The purpose of a stewarding meeting is to make time for the steward to support their stewardee in a more deliberate long-term way. 
 
-Things you might discuss: 
+**Things you might discuss:** 
 
 - how can I best support you?
 - in the last month
@@ -20,7 +20,8 @@ Things you might discuss:
 - what are your longer term goals?
 - is there anything you want to check in on again at our next meeting?
 
-Things that can contribute to great steward meetings:
+
+**Things that can contribute to great steward meetings:**
 
 - clear meeting times
   - google cal so you both have a record 
