@@ -13,6 +13,7 @@
 
 - [**Loomio**](https://www.loomio.org/g/1xCPyY46/enspiral)  general Enspiral-related discussions
 - [**Google+**](https://plus.google.com/u/0/communities/116868233957153111149?cfem=1)  connect with the broader network about random things
+- [**Enspiral Agreements**](https://github.com/enspiral/agreements) decisions that define what we value, how we operate
 
 ## Other SaaS tools
 
