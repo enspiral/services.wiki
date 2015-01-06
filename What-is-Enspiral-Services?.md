@@ -1,4 +1,5 @@
 Enspiral Services is a collective of professionals who share [Enspiral](http://www.enspiral.com) values. We share resources and expertise in order to work more effectively.
+See this repo - [**Enspiral Agreements**](https://github.com/enspiral/agreements) - which outline our values and intentions.
 
  
 ## Documents about Enspiral
