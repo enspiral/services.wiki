@@ -51,6 +51,12 @@ Folder sidebars - use custom Sidebars for each folder / section? Too much effort
 * Google Drive access, usage, guidelines (folder creation & permissions, sharing)
 * Various sign forms (contributor etc)
 * Screenshots for invoicing, my.enspiral etc
+* Document / Drive / Password Security & Security Practices
+* Insurance for Equipment Purchases
+	* Contractors / Sole Traders - Personal contents insurance
+	* Employees - What Services will / won't cover etc. 
+	* Leasing vs buying outright
+	 
 
 
 
