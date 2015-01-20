@@ -56,8 +56,16 @@ Folder sidebars - use custom Sidebars for each folder / section? Too much effort
 	* Contractors / Sole Traders - Personal contents insurance
 	* Employees - What Services will / won't cover etc. 
 	* Leasing vs buying outright
-	 
-
+* Onboarding
+	* Checklist - forms, employment or contractor contract etc. 
+* Security Recommendations
+	* Protecting Enspiral documents / information
+	* LastPass / 1Password for passwords
+	* Encryption
+	* Laptop passwords / encryption
+	* Recommendations
+	* Backups 
+	* Insurance for equipment
 
 
 ## Distant Future
