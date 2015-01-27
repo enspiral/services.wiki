@@ -46,3 +46,5 @@ It's an unlikely scenario given that if someone was going to sue someone they'll
 In some cases, however, contractors may still want to consider getting their own indemnity insurance alongside what is provided to Enspiral Services to ensure they have 100% coverage for any work they do. 
 
 Loomio discussion: https://www.loomio.org/d/9zfS1gnG/renewing-indemnity-insurance-does-your-work-fit-within-this-description
+
+[Documentation](https://docs.google.com/a/enspiral.com/document/d/1adoc0HzxJJtsn-pB6fnio4NEnJeM2_Sy7gpIJ4LKMsU/edit#heading=h.6pxt451sztv9)
