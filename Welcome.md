@@ -61,24 +61,24 @@ Enspiral uses Loomio to make collaborative decisions. There's a group for Enspir
 ### Set-Up Checklist
 ### Enspiral (overall network)
 For help: contact@enspiral.com
-Google Apps
-Email address
-Enspiral Loomio Group
+* Google Apps
+* Email address
+* Enspiral Loomio Group
 
 ### Enspiral Services (company specific)
 For help: services@enspiral.com
-Contract
-IR330  (IRD - Tax Code Declaration)
-Minutedock
-Enspiral Account
-Enspiral Services Loomio
-Xero (project managers only)
+* Contract
+* IR330  (IRD - Tax Code Declaration)
+* Minutedock
+* Enspiral Account
+* Enspiral Services Loomio
+* Xero (project managers only)
 
 ### Wellington Office
 For help: space@enspiral.com
-office mailing list
-office calendar
-Desk 
-Key card
+* office mailing list
+* office calendar
+* Desk 
+* Key card
 
 [Welcome Doc](https://docs.google.com/a/enspiral.com/document/d/1xsoEXqWeAVEDXLYnmg8yv2D1welolbP3UMZ4otU2uS0/edit#heading=h.97ewskn8trxr)
