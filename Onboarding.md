@@ -32,6 +32,8 @@ The following forms are designed to make easier for admins to set up the appropr
   - my.enspiral (Enspiral backend) account (SA)
   - Xero (SA)
 
+ENSURE YOU EMAIL services@enspiral.com once you have completed the form.
+
 [Onboarding form 2](https://docs.google.com/a/enspiral.com/forms/d/1t94CQANf7aeNDBdmukUHktkvGmTawBxVXXkln4f5sfA/viewform) - confirm contract signed, accounts set up correctly
 
 Make sure you send the new member a copy of the [Welcome Document](https://docs.google.com/a/enspiral.com/document/d/1xsoEXqWeAVEDXLYnmg8yv2D1welolbP3UMZ4otU2uS0/edit#heading=h.baz8ly1ft2a0) 
