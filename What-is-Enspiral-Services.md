@@ -1,4 +1,4 @@
-Enspiral Services Ltd is (currently) the largest company (in terms of turnover) within the Enspiral Network.  It is primarily an invisible brand within Enspiral with each team able to create and present their own brand to clients.   
+**Enspiral Services Ltd** is (currently) the largest company (in terms of turnover) within the Enspiral Network.  It is primarily an invisible brand within Enspiral with each team able to create and present their own brand to clients.   
 
 Enspiral Services Limited is the company through which most new ventures and freelancers enter the network. Currently Services is made up of six teams:
 
