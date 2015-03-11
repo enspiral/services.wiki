@@ -66,8 +66,27 @@ Folder sidebars - use custom Sidebars for each folder / section? Too much effort
 	* Recommendations
 	* Backups 
 	* Insurance for equipment
+* Invoice Branding
+
+* Contracts
+   * clients providing contracts to Services
+      * Have legal review
+      * Who pays for review? (Team, or Services?)
+
+
+### Training
+
+	* Servcies Credit Card reconciliation process (particular care around GST vs non GST)
+	   * video done - link
+	* Xero handling invoices / payments from non-GST registered customers / suppliers
 
 
 ## Distant Future
 * GPG Keys for sensitive comms?
+
+
+### Enspiral Foundation Wiki
+
+* What is the board: https://docs.google.com/document/d/1fhZcb9j8vPYoAHhcR1QAI5AyXtBIYgNx2XmMohdAPNc/edit#heading=h.5rdjou7xgghd
+* Enspiral FAQ: https://docs.google.com/document/d/1wyXAXe_yn0m6m03NFC_3r-Y4Om0oJdyqtzjCDKTk0tA/edit#heading=h.ndcavk4sga4u
 
