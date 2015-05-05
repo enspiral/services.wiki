@@ -20,7 +20,15 @@ Even if you’re an employee, if your income is lumpy, irregular, or if you go o
 
 Enspiral has an agreement with our bookkeeper Dale de Graaf to offer employees a good deal on filing individual returns. If you’re interested, email him at accounts@enspiral.com. You can be an employee and still file a return if you qualify for tax back.
 
-## Tell me about being an Contractor…
+It is important to note the following (also indicated in your contract):
+
+Employee’s salary and Enspiral Services Account
+
+The Employee shall be entitled to set his or her own income, provided that at no time the employee will be entitled to MORE than:   
+
+A sum represented by a percentage of all time billed by that employee and collected by the Employer from the customer, LESS any sums required to pay for any equipment required (in the Employee’s discretion) for that employee’s business unit, and any holiday pay, sick pay and Kiwisaver contribution under this agreement, and any expenses incurred by the business unit.  The percentage paid will ordinarily be 80%, however from time to time, after consultation with the employee, a lower or higher percentage will apply to a particular project for the duration of that project.The Employee accesses his or her salary by requesting the Employer to pay his or her salary from the Employee’s designated Enspiral Services account.  The Employer will deduct PAYE from all sums paid for wages, holiday pay or sick pay.
+
+## Tell me about being a Contractor…
 There may be benefit to running your own business but there are also costs associated.vIt depends on what your personal business is, and if this is different to Enspiral’s core business. 
 
 If you are in the business of “Music Computing” and you spend of your some time at Enspiral working on code, but you also work for another company who makes music websites, then you may need stuff (like a sweet stereo) that is not a part of Enspiral’s core business. You can use your company to buy this stuff and it is tax deductible, whereas you would not be able to claim it through Enspiral.
